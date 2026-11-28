@@ -1,3 +1,8 @@
+## v0.3.4 — 2026-11-28
+
+- Weapon swap (W) now works while auto-target (G) is on: attacks pause briefly, the swap goes through, then auto-target resumes on the same target.
+- Credits: Oroborius and eroticsMafia are shown in gold in the QoL panel.
+
 ## v0.3.3 — 2026-11-28
 
 - Fixed being disconnected with "Patch manifest verification failed" on some servers after v0.3.2.
