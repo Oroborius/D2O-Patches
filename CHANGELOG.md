@@ -1,3 +1,8 @@
+## v0.3.8 — 2026-11-29
+
+- Fixed: pasting a long message no longer drops text in the middle. Long pastes are split at word breaks into messages that fit, in order.
+- A paste that would need more than 10 messages is refused with a note instead of being cut.
+
 ## v0.3.7 — 2026-11-29
 
 - Changed chat-paste — Chat paste + multi-line (Shift+Enter)
