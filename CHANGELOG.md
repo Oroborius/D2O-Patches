@@ -1,3 +1,9 @@
+## v0.3.6 — 2026-11-29
+
+- Added chat-paste — Paste into chat (Ctrl+V)
+
+- New: paste into the chat box with Ctrl+V (or Shift+Insert). The first line of your clipboard is typed in for you.
+
 ## v0.3.5 — 2026-11-29
 
 - Auto-target (G) now switches off when your character dies, instead of trying to keep attacking after you respawn in town.
