@@ -1,3 +1,10 @@
+## v0.3.7 — 2026-11-29
+
+- Changed chat-paste — Chat paste + multi-line (Shift+Enter)
+
+- Multi-line chat: Shift+Enter starts a new line; Enter sends every line as its own message, in order.
+- Pasting several lines (Ctrl+V) queues each line; very long lines are split at word breaks.
+
 ## v0.3.6 — 2026-11-29
 
 - Added chat-paste — Paste into chat (Ctrl+V)
