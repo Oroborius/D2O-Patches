@@ -1,3 +1,8 @@
+## v0.3.5 — 2026-11-29
+
+- Auto-target (G) now switches off when your character dies, instead of trying to keep attacking after you respawn in town.
+- It also switches off if the target ends up far away (waypoint, town portal).
+
 ## v0.3.4 — 2026-11-28
 
 - Weapon swap (W) now works while auto-target (G) is on: attacks pause briefly, the swap goes through, then auto-target resumes on the same target.
