@@ -1,3 +1,10 @@
+## v0.3.9 — 2026-11-29
+
+- Added custom-controls — Custom Controls: rebind game and QoL keys (Esc > QoL Patches)
+
+- New: Custom Controls (Esc > QoL Patches): rebind QoL and game controls to any key or combination (Ctrl/Shift/Alt, mouse 4/5), with conflict warnings and resets. Weapon swap under auto-target follows your swap key.
+- Your Discord link is now remembered on this PC after you link once with /link and .link <code>.
+
 ## v0.3.8 — 2026-11-29
 
 - Fixed: pasting a long message no longer drops text in the middle. Long pastes are split at word breaks into messages that fit, in order.

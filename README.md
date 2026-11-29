@@ -2,7 +2,7 @@
 
 Client quality-of-life patches for vanilla Diablo II: Lord of Destruction 1.14d.
 
-[Download v0.3.8](https://github.com/Oroborius/D2O-Patches/releases/download/v0.3.8/D2O-QoL-Patch-v0.3.8.zip)
+[Download v0.3.9](https://github.com/Oroborius/D2O-Patches/releases/download/v0.3.9/D2O-QoL-Patch-v0.3.9.zip)
 
 Install by copying version.dll next to Game.exe in your vanilla Diablo II: Lord of Destruction 1.14d folder.
 
@@ -22,6 +22,7 @@ Get D2GL appears while D2GL is not installed. After you agree, it downloads the 
 - Chat paste + multi-line (Shift+Enter) — Chat paste + multi-line (Shift+Enter)
 - Lower CPU use — Reduces CPU use when the game is idle.
 - Prevent stat bar crashes — Prevents a crash when a stat bar displays an unusually large value.
+- Custom Controls — Custom Controls: rebind game and QoL keys (Esc > QoL Patches)
 - Use D2GL renderer — Clear Use D2GL renderer and restart to use the stock windowed renderer when D2GL is installed.
 - Disable Battle.net button — Disables the Battle.net entry on the main menu.
 - Faster TCP/IP joins — Shortens the loading wait when joining a TCP/IP game.
