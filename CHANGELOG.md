@@ -1,3 +1,7 @@
+## v0.3.15 — 2026-11-30
+
+- Item editor: real skill names, best rolls listed first, and the full list loads once so scrolling is instant.
+
 ## v0.3.14 — 2026-11-30
 
 - Item editor: Ctrl+E works on the item under your mouse (inventory, stash, cube) and you can add affixes to free slots.
