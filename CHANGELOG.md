@@ -1,3 +1,7 @@
+## v0.3.16 — 2026-11-30
+
+- Item editor: every legal affix is offered for all item types, and an Ethereal toggle where the base allows it.
+
 ## v0.3.15 — 2026-11-30
 
 - Item editor: real skill names, best rolls listed first, and the full list loads once so scrolling is instant.
