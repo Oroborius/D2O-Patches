@@ -1,3 +1,7 @@
+## v0.3.14 — 2026-11-30
+
+- Item editor: Ctrl+E works on the item under your mouse (inventory, stash, cube) and you can add affixes to free slots.
+
 ## v0.3.13 — 2026-11-30
 
 - Item editor: the X button now removes an affix; edited items can be placed or dropped right away.
