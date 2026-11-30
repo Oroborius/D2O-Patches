@@ -1,3 +1,11 @@
+## v0.3.10 — 2026-11-30
+
+- Added quick-move — Ctrl+click to move items. Ctrl+Shift+click a panel background to move all. Hold Alt to include charms.
+
+- New: Quick move. Ctrl+click moves an item between inventory and stash/cube (or drops it with neither open); Ctrl+Shift+click a panel background moves all (Alt includes charms).
+- Custom Controls: Shift+Esc or Clear unbinds a key.
+- Fixed the saved Discord link getting lost after a login.
+
 ## v0.3.9 — 2026-11-29
 
 - Added custom-controls — Custom Controls: rebind game and QoL keys (Esc > QoL Patches)

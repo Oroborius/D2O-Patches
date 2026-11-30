@@ -2,7 +2,7 @@
 
 Client quality-of-life patches for vanilla Diablo II: Lord of Destruction 1.14d.
 
-[Download v0.3.9](https://github.com/Oroborius/D2O-Patches/releases/download/v0.3.9/D2O-QoL-Patch-v0.3.9.zip)
+[Download v0.3.10](https://github.com/Oroborius/D2O-Patches/releases/download/v0.3.10/D2O-QoL-Patch-v0.3.10.zip)
 
 Install by copying version.dll next to Game.exe in your vanilla Diablo II: Lord of Destruction 1.14d folder.
 
@@ -36,4 +36,5 @@ Get D2GL appears while D2GL is not installed. After you agree, it downloads the 
 - Long names over players — Shows full player names on compatible servers and, with the party patch, supports optional Discord account linking.
 - Party list: scroll through every player — Adds scrolling to the party screen for larger groups.
 - Prevent crashes in larger parties — Keeps the party screen stable when a host sends more than eight player records.
+- Quick Move — Ctrl+click to move items. Ctrl+Shift+click a panel background to move all. Hold Alt to include charms.
 - Skip logos and intro — Skips the startup videos and opens the main menu.
