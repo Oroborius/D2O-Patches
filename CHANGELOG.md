@@ -1,3 +1,9 @@
+## v0.3.11 — 2026-11-30
+
+- Changed custom-controls — Rebind game and QoL keys. Ctrl+E opens the Item editor on compatible servers (Esc > QoL Patches).
+
+- New: in-game item editor for legit characters (Ctrl+E, or Esc > QoL Patches): swap or remove affixes on magic/rare/crafted items; the server checks every change.
+
 ## v0.3.10 — 2026-11-30
 
 - Added quick-move — Ctrl+click to move items. Ctrl+Shift+click a panel background to move all. Hold Alt to include charms.
