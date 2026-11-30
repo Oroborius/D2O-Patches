@@ -1,3 +1,7 @@
+## v0.3.12 — 2026-11-30
+
+- Fixed the item editor (Ctrl+E) waiting forever for the server.
+
 ## v0.3.11 — 2026-11-30
 
 - Changed custom-controls — Rebind game and QoL keys. Ctrl+E opens the Item editor on compatible servers (Esc > QoL Patches).
