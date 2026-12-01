@@ -1,3 +1,15 @@
+## v0.3.19 — 2026-12-01
+
+- Changed chat-emoji — Show item, rune and skill icons and coloured badges in game chat when players type emoji codes, and keep the text colour on every row of a wrapped chat line.
+- Added chat-readability — Shows the message text of incoming chat in a colour you pick in the QoL menu. Names, rank labels and emoji keep their colours. Off by default.
+- Added cursor-teleport — Press H (rebindable in Custom Controls) to teleport to the spot under the cursor on a compatible server that allows your rank to use its teleport command; otherwise nothing happens.
+- Changed no-character-save — Keeps your local character save unchanged during TCP/IP and single-player games. Off by default.
+
+- Chat readability (off by default): pick your own chat text colour in the QoL menu.
+- Cursor teleport (off by default, mods and up): press H to teleport to the cursor.
+- No gap after name icons in chat; wrapped chat lines keep their colour.
+- No Character Save is now off by default for new installs.
+
 ## v0.3.18 — 2026-12-01
 
 - If the game closes unexpectedly, the crash location is now written to d2devkit_loader.log.

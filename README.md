@@ -2,7 +2,7 @@
 
 Client quality-of-life patches for vanilla Diablo II: Lord of Destruction 1.14d.
 
-[Download v0.3.18](https://github.com/Oroborius/D2O-Patches/releases/download/v0.3.18/D2O-QoL-Patch-v0.3.18.zip)
+[Download v0.3.19](https://github.com/Oroborius/D2O-Patches/releases/download/v0.3.19/D2O-QoL-Patch-v0.3.19.zip)
 
 Install by copying version.dll next to Game.exe in your vanilla Diablo II: Lord of Destruction 1.14d folder.
 
@@ -18,10 +18,12 @@ Get D2GL appears while D2GL is not installed. After you agree, it downloads the 
 
 - Auto-attack hostile players (hacked only) — Hold the selected skill on the nearest hostile player when the server allows it for your hacked character.
 - Character list tools — Adds move up, pin and read-only icons to each character on the character-select screen; a read-only character is never saved.
-- Chat emoji — Show item, rune and skill icons and coloured badges in game chat when players type emoji codes.
+- Chat emoji — Show item, rune and skill icons and coloured badges in game chat when players type emoji codes, and keep the text colour on every row of a wrapped chat line.
 - Chat paste + multi-line (Shift+Enter) — Chat paste + multi-line (Shift+Enter)
+- Chat readability — Shows the message text of incoming chat in a colour you pick in the QoL menu. Names, rank labels and emoji keep their colours. Off by default.
 - Lower CPU use — Reduces CPU use when the game is idle.
 - Prevent stat bar crashes — Prevents a crash when a stat bar displays an unusually large value.
+- Cursor teleport — Press H (rebindable in Custom Controls) to teleport to the spot under the cursor on a compatible server that allows your rank to use its teleport command; otherwise nothing happens.
 - Custom Controls — Rebind game and QoL keys. Ctrl+E opens the Item editor on compatible servers (Esc > QoL Patches).
 - Use D2GL renderer — Clear Use D2GL renderer and restart to use the stock windowed renderer when D2GL is installed.
 - Disable Battle.net button — Disables the Battle.net entry on the main menu.
@@ -31,7 +33,7 @@ Get D2GL appears while D2GL is not installed. After you agree, it downloads the 
 - Reveal maps on private servers — Shows the automap when a compatible private server requests it.
 - Mouse lock (Ctrl+L) — Press Ctrl+L to lock or release the mouse cursor inside the game window.
 - Run multiple game windows — Allows more than one game window to run at once.
-- Never overwrite my character save — Keeps your local character save unchanged during TCP/IP and single-player games.
+- Never overwrite my character save — Keeps your local character save unchanged during TCP/IP and single-player games. Off by default.
 - Life/mana % on orbs — Shows your life and mana as a percentage in gold text on the life and mana orbs.
 - Long names over players — Shows full player names on compatible servers and, with the party patch, supports optional Discord account linking.
 - Party list: scroll through every player — Adds scrolling to the party screen for larger groups.
