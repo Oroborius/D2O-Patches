@@ -2,7 +2,7 @@
 
 Client quality-of-life patches for vanilla Diablo II: Lord of Destruction 1.14d.
 
-[Download v0.3.19](https://github.com/Oroborius/D2O-Patches/releases/download/v0.3.19/D2O-QoL-Patch-v0.3.19.zip)
+[Download v0.3.20](https://github.com/Oroborius/D2O-Patches/releases/download/v0.3.20/D2O-QoL-Patch-v0.3.20.zip)
 
 Install by copying version.dll next to Game.exe in your vanilla Diablo II: Lord of Destruction 1.14d folder.
 
@@ -23,7 +23,7 @@ Get D2GL appears while D2GL is not installed. After you agree, it downloads the 
 - Chat readability — Shows the message text of incoming chat in a colour you pick in the QoL menu. Names, rank labels and emoji keep their colours. Off by default.
 - Lower CPU use — Reduces CPU use when the game is idle.
 - Prevent stat bar crashes — Prevents a crash when a stat bar displays an unusually large value.
-- Cursor teleport — Press H (rebindable in Custom Controls) to teleport to the spot under the cursor on a compatible server that allows your rank to use its teleport command; otherwise nothing happens.
+- Cursor teleport — Press H (rebindable in Custom Controls) to teleport to the spot under the cursor: in single player, or on a D2O server that allows your rank to use its teleport command (the client asks the server first). Anywhere else H keeps its normal function.
 - Custom Controls — Rebind game and QoL keys. Ctrl+E opens the Item editor on compatible servers (Esc > QoL Patches).
 - Use D2GL renderer — Clear Use D2GL renderer and restart to use the stock windowed renderer when D2GL is installed.
 - Disable Battle.net button — Disables the Battle.net entry on the main menu.

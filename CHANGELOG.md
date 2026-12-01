@@ -1,3 +1,9 @@
+## v0.3.20 — 2026-12-01
+
+- Changed cursor-teleport — Press H (rebindable in Custom Controls) to teleport to the spot under the cursor: in single player, or on a D2O server that allows your rank to use its teleport command (the client asks the server first). Anywhere else H keeps its normal function.
+
+- Cursor teleport (H) is on by default again: it asks the server first, so only players allowed to teleport use it; everyone else keeps H for Help. Single player: H teleports to the cursor.
+
 ## v0.3.19 — 2026-12-01
 
 - Changed chat-emoji — Show item, rune and skill icons and coloured badges in game chat when players type emoji codes, and keep the text colour on every row of a wrapped chat line.
