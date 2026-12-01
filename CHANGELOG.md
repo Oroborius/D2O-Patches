@@ -1,3 +1,7 @@
+## v0.3.18 — 2026-12-01
+
+- If the game closes unexpectedly, the crash location is now written to d2devkit_loader.log.
+
 ## v0.3.17 — 2026-12-01
 
 - Hub objects set to hide their name show no name, and objects with collision turned off can be walked through.
