@@ -1,3 +1,7 @@
+## v0.3.17 — 2026-12-01
+
+- Hub objects set to hide their name show no name, and objects with collision turned off can be walked through.
+
 ## v0.3.16 — 2026-11-30
 
 - Item editor: every legal affix is offered for all item types, and an Ethereal toggle where the base allows it.
