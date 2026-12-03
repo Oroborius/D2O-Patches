@@ -1,3 +1,7 @@
+## v0.3.21 — 2026-12-03
+
+- No character save now starts unchecked for everyone. Older installs had it switched on by default; it is turned off once. Check it again in the QoL menu if you want it.
+
 ## v0.3.20 — 2026-12-01
 
 - Changed cursor-teleport — Press H (rebindable in Custom Controls) to teleport to the spot under the cursor: in single player, or on a D2O server that allows your rank to use its teleport command (the client asks the server first). Anywhere else H keeps its normal function.
