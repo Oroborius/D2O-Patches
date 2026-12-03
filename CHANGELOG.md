@@ -1,3 +1,31 @@
+## v0.3.22 — 2026-12-03
+
+- Changed auto-target-hold — Hold the selected skill on the nearest hostile player when the server allows it for your hacked character.
+- Changed char-list-tools — Adds move up, pin and read-only icons to each character on the character-select screen; a read-only character is never saved.
+- Changed chat-emoji — Show item, rune and skill icons and coloured badges in game chat when players type emoji codes, and keep the text colour on every row of a wrapped chat line.
+- Changed chat-paste — Chat paste + multi-line (Shift+Enter)
+- Changed cpu-fix — Reduces CPU use when the game is idle.
+- Changed crash-guard-panel-bars — Prevents a crash when a stat bar displays an unusually large value.
+- Changed custom-controls — Rebind game and QoL keys. Ctrl+E opens the Item editor on compatible servers (Esc > QoL Patches).
+- Changed d2gl-renderer — Clear Use D2GL renderer and restart to use the stock windowed renderer when D2GL is installed.
+- Changed disable-bnet — Disables the Battle.net entry on the main menu.
+- Changed hyper-join — Shortens the loading wait when joining a TCP/IP game.
+- Changed item-tooltip-overflow-fix — Prevents crashes when displaying unusually long item tooltips.
+- Changed life-globe-true-values — Displays accurate life and mana values above the usual limit in a compact vertical fraction.
+- Changed map-reveal — Shows the automap when a compatible private server requests it.
+- Changed mouse-lock — Press Ctrl+L to lock or release the mouse cursor inside the game window.
+- Changed multi-instance — Allows more than one game window to run at once.
+- Changed no-character-save — Keeps your local character save unchanged during TCP/IP and single-player games. Off by default.
+- Added no-monsters-sp — Single player only: no hostile monsters spawn, so towns, NPCs, mercenaries and summons keep working. Quest bosses never appear, so kill quests cannot be finished. Applies at the next game start. Off by default.
+- Changed orb-percent — Shows your life and mana as a percentage in gold text on the life and mana orbs.
+- Changed overhead-long-names — Shows full player names on compatible servers and, with the party patch, supports optional Discord account linking.
+- Changed party-list-scroll — Adds scrolling to the party screen for larger groups.
+- Changed party-list-unlimited — Keeps the party screen stable when a host sends more than eight player records.
+- Changed quick-move — Ctrl+click to move items. Ctrl+Shift+click a panel background to move all. Hold Alt to include charms.
+- Changed skip-intro — Skips the startup videos and opens the main menu.
+
+- New option (off by default): No monsters (single player). Monsters never spawn in single-player games, including bosses, so kill quests can't be finished while it's on. Has no effect online. Applies at the next game start.
+
 ## v0.3.21 — 2026-12-03
 
 - No character save now starts unchecked for everyone. Older installs had it switched on by default; it is turned off once. Check it again in the QoL menu if you want it.

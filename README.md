@@ -2,7 +2,7 @@
 
 Client quality-of-life patches for vanilla Diablo II: Lord of Destruction 1.14d.
 
-[Download v0.3.21](https://github.com/Oroborius/D2O-Patches/releases/download/v0.3.21/D2O-QoL-Patch-v0.3.21.zip)
+[Download v0.3.22](https://github.com/Oroborius/D2O-Patches/releases/download/v0.3.22/D2O-QoL-Patch-v0.3.22.zip)
 
 Don't wanna manually install? Try this installer as admin: https://github.com/Oroborius/D2O-Patches/releases/latest/download/D2O-QoL-Installer.exe
 
@@ -36,6 +36,7 @@ Get D2GL appears while D2GL is not installed. After you agree, it downloads the 
 - Mouse lock (Ctrl+L) — Press Ctrl+L to lock or release the mouse cursor inside the game window.
 - Run multiple game windows — Allows more than one game window to run at once.
 - Never overwrite my character save — Keeps your local character save unchanged during TCP/IP and single-player games. Off by default.
+- No monsters (single player) — Single player only: no hostile monsters spawn, so towns, NPCs, mercenaries and summons keep working. Quest bosses never appear, so kill quests cannot be finished. Applies at the next game start. Off by default.
 - Life/mana % on orbs — Shows your life and mana as a percentage in gold text on the life and mana orbs.
 - Long names over players — Shows full player names on compatible servers and, with the party patch, supports optional Discord account linking.
 - Party list: scroll through every player — Adds scrolling to the party screen for larger groups.
