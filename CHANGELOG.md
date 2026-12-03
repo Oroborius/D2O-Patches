@@ -1,3 +1,7 @@
+## v0.3.23 — 2026-12-03
+
+- Life/mana % on orbs now shows 100% when full (it could show 99% at max). - The item editor can now open uniques and runewords to switch them ethereal on/off (takes effect with the next server update).
+
 ## v0.3.22 — 2026-12-03
 
 - Changed auto-target-hold — Hold the selected skill on the nearest hostile player when the server allows it for your hacked character.
