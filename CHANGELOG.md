@@ -1,3 +1,7 @@
+## v0.3.24 — 2026-12-05
+
+Move all (Ctrl+Shift+click) now also works when you click an item and says why when nothing moves; the Discord link is kept even if the game folder can't be written
+
 ## v0.3.23 — 2026-12-03
 
 - Life/mana % on orbs now shows 100% when full (it could show 99% at max). - The item editor can now open uniques and runewords to switch them ethereal on/off (takes effect with the next server update).
