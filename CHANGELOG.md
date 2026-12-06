@@ -1,3 +1,7 @@
+## v0.3.25 — 2026-12-06
+
+Ctrl+click sells to an open shop; true damage on the character screen (counts +damage like Grief with ED); fast stat points (Ctrl 5, Shift 25, Ctrl+Shift all) and Shift+click maxes a skill; item editor no longer covered by overhead names
+
 ## v0.3.24 — 2026-12-05
 
 Move all (Ctrl+Shift+click) now also works when you click an item and says why when nothing moves; the Discord link is kept even if the game folder can't be written

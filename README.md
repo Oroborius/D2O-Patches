@@ -2,7 +2,7 @@
 
 Client quality-of-life patches for vanilla Diablo II: Lord of Destruction 1.14d.
 
-[Download v0.3.24](https://github.com/Oroborius/D2O-Patches/releases/download/v0.3.24/D2O-QoL-Patch-v0.3.24.zip)
+[Download v0.3.25](https://github.com/Oroborius/D2O-Patches/releases/download/v0.3.25/D2O-QoL-Patch-v0.3.25.zip)
 
 Don't wanna manually install? Try this installer as admin: https://github.com/Oroborius/D2O-Patches/releases/latest/download/D2O-QoL-Installer.exe
 
@@ -29,6 +29,7 @@ Get D2GL appears while D2GL is not installed. After you agree, it downloads the 
 - Custom Controls — Rebind game and QoL keys. Ctrl+E opens the Item editor on compatible servers (Esc > QoL Patches).
 - Use D2GL renderer — Clear Use D2GL renderer and restart to use the stock windowed renderer when D2GL is installed.
 - Disable Battle.net button — Disables the Battle.net entry on the main menu.
+- Fast stat and skill points — Spend points faster. Character screen stat + buttons: Ctrl+click adds 5, Shift+click adds 25, Ctrl+Shift+click adds all remaining (never more than you have). Skill tree: Shift+click puts points into that skill until it is maxed, a requirement stops it, or you run out. Plain clicks are unchanged. Off by default.
 - Faster TCP/IP joins — Shortens the loading wait when joining a TCP/IP game.
 - Prevent long item tooltip crashes — Prevents crashes when displaying unusually long item tooltips.
 - Show high life and mana values — Displays accurate life and mana values above the usual limit in a compact vertical fraction.
@@ -41,5 +42,6 @@ Get D2GL appears while D2GL is not installed. After you agree, it downloads the 
 - Long names over players — Shows full player names on compatible servers and, with the party patch, supports optional Discord account linking.
 - Party list: scroll through every player — Adds scrolling to the party screen for larger groups.
 - Prevent crashes in larger parties — Keeps the party screen stable when a host sends more than eight player records.
-- Quick Move — Ctrl+click to move items. Ctrl+Shift+click a panel (an item or an empty spot) to move all of it. Hold Alt to include charms.
+- Quick Move — Ctrl+click to move items. Ctrl+Shift+click a panel (an item or an empty spot) to move all of it. Hold Alt to include charms. With a shop open, Ctrl+click sells an item from your inventory.
 - Skip logos and intro — Skips the startup videos and opens the main menu.
+- True damage on the character screen — Makes the damage on the character screen and in skill tooltips count flat +damage (like Grief) from all equipped items and multiply it by enhanced damage, matching what a hit really does. Off by default.
