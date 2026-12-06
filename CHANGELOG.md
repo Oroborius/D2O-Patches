@@ -1,3 +1,7 @@
+## v0.3.26 — 2026-12-06
+
+Item editor: Upgrade base and Downgrade base buttons (normal, exceptional, elite)
+
 ## v0.3.25 — 2026-12-06
 
 Ctrl+click sells to an open shop; true damage on the character screen (counts +damage like Grief with ED); fast stat points (Ctrl 5, Shift 25, Ctrl+Shift all) and Shift+click maxes a skill; item editor no longer covered by overhead names
