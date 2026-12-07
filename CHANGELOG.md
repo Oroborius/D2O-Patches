@@ -1,3 +1,7 @@
+## v0.3.28 — 2026-12-07
+
+Character screen damage now matches real hits: weapons, Grief-style flat damage and Assassin kicks
+
 ## v0.3.27 — 2026-12-07
 
 Faster weapon swap during auto-target (sent instantly, retried until it lands) and faster quick move / move all

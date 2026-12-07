@@ -2,7 +2,7 @@
 
 Client quality-of-life patches for vanilla Diablo II: Lord of Destruction 1.14d.
 
-[Download v0.3.27](https://github.com/Oroborius/D2O-Patches/releases/download/v0.3.27/D2O-QoL-Patch-v0.3.27.zip)
+[Download v0.3.28](https://github.com/Oroborius/D2O-Patches/releases/download/v0.3.28/D2O-QoL-Patch-v0.3.28.zip)
 
 Don't wanna manually install? Try this installer as admin: https://github.com/Oroborius/D2O-Patches/releases/latest/download/D2O-QoL-Installer.exe
 
@@ -44,4 +44,4 @@ Get D2GL appears while D2GL is not installed. After you agree, it downloads the 
 - Prevent crashes in larger parties — Keeps the party screen stable when a host sends more than eight player records.
 - Quick Move — Ctrl+click to move items. Ctrl+Shift+click a panel (an item or an empty spot) to move all of it. Hold Alt to include charms. With a shop open, Ctrl+click sells an item from your inventory.
 - Skip logos and intro — Skips the startup videos and opens the main menu.
-- True damage on the character screen — Makes the damage on the character screen and in skill tooltips count flat +damage (like Grief) from all equipped items and multiply it by enhanced damage, matching what a hit really does. Off by default.
+- True damage on the character screen — Shows weapon and Assassin kick damage using the game’s hit calculations, including flat +damage (like Grief) for weapons, boots for kicks, and damage fractions until the final display.
