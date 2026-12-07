@@ -1,3 +1,7 @@
+## v0.3.27 — 2026-12-07
+
+Faster weapon swap during auto-target (sent instantly, retried until it lands) and faster quick move / move all
+
 ## v0.3.26 — 2026-12-06
 
 Item editor: Upgrade base and Downgrade base buttons (normal, exceptional, elite)
