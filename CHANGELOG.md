@@ -1,3 +1,7 @@
+## v0.3.30 — 2026-12-08
+
+Quick Move no longer doubles moves when the server is slow, and an inventory desync no longer crashes the game.
+
 ## v0.3.29 — 2026-12-08
 
 Fixed a QoL menu option that showed only (restart) instead of its name.

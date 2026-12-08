@@ -2,7 +2,7 @@
 
 Client quality-of-life patches for vanilla Diablo II: Lord of Destruction 1.14d.
 
-[Download v0.3.29](https://github.com/Oroborius/D2O-Patches/releases/download/v0.3.29/D2O-QoL-Patch-v0.3.29.zip)
+[Download v0.3.30](https://github.com/Oroborius/D2O-Patches/releases/download/v0.3.30/D2O-QoL-Patch-v0.3.30.zip)
 
 Don't wanna manually install? Try this installer as admin: https://github.com/Oroborius/D2O-Patches/releases/latest/download/D2O-QoL-Installer.exe
 
