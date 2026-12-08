@@ -1,3 +1,7 @@
+## v0.3.29 — 2026-12-08
+
+Fixed a QoL menu option that showed only (restart) instead of its name.
+
 ## v0.3.28 — 2026-12-07
 
 Character screen damage now matches real hits: weapons, Grief-style flat damage and Assassin kicks
