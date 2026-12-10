@@ -1,3 +1,7 @@
+## v0.3.31 — 2026-12-10
+
+Item editor: changes are staged and saved together (Save item, or Save and close). Ctrl+click dropping items no longer crashes. Shift+click skill points now log why a run stops.
+
 ## v0.3.30 — 2026-12-08
 
 Quick Move no longer doubles moves when the server is slow, and an inventory desync no longer crashes the game.
