@@ -1,3 +1,7 @@
+## v0.3.32 — 2026-12-11
+
+D2GL download: retry dropped downloads and say why it failed
+
 ## v0.3.31 — 2026-12-10
 
 Item editor: changes are staged and saved together (Save item, or Save and close). Ctrl+click dropping items no longer crashes. Shift+click skill points now log why a run stops.
