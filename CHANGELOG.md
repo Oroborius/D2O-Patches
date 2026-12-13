@@ -1,3 +1,7 @@
+## v0.3.33 — 2026-12-13
+
+Quick move: fixed invisible items left in the inventory after moving charms
+
 ## v0.3.32 — 2026-12-11
 
 D2GL download: retry dropped downloads and say why it failed
