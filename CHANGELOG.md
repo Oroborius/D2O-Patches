@@ -1,3 +1,7 @@
+## v0.3.34 — 2026-12-21
+
+Item editor: level filter button
+
 ## v0.3.33 — 2026-12-13
 
 Quick move: fixed invisible items left in the inventory after moving charms
