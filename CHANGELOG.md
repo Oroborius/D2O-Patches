@@ -1,3 +1,7 @@
+## v0.3.35 — 2026-12-31
+
+Fix Dragon Tail max damage shown on the character screen
+
 ## v0.3.34 — 2026-12-21
 
 Item editor: level filter button
